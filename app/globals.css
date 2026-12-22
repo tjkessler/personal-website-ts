@@ -9,7 +9,7 @@
   --background: #f8fafc;
   --foreground: #0f172a;
   --muted: #e2e8f0;
-  --muted-foreground: #64748b;
+  --muted-foreground: #475569;
   /* Interactive: links, CTAs, focus */
   --accent: #1d4ed8;
   --accent-foreground: #ffffff;
@@ -52,7 +52,7 @@
   --background: #f8fafc;
   --foreground: #0f172a;
   --muted: #e2e8f0;
-  --muted-foreground: #64748b;
+  --muted-foreground: #475569;
   --accent: #1d4ed8;
   --accent-foreground: #ffffff;
   --brand: #0f766e;
@@ -67,23 +67,26 @@
   --header-fg: #0f172a;
 }
 
-[data-theme="dark"] {
-  --background: #0b1220;
-  --foreground: #e2e8f0;
-  --muted: #1e293b;
-  --muted-foreground: #94a3b8;
-  --accent: #60a5fa;
-  --accent-foreground: #0b1220;
-  --brand: #2dd4bf;
-  --brand-foreground: #042f2e;
-  --warm: #f59e0b;
-  --warm-foreground: #1c1003;
-  --chip-rose: #fb7185;
-  --chip-sky: #38bdf8;
-  --chip-lime: #a3e635;
-  --border: #334155;
-  --header-bg: #111827;
-  --header-fg: #e2e8f0;
+/* Screen only, so dark-mode visitors still print the light palette */
+@media screen {
+  [data-theme="dark"] {
+    --background: #0b1220;
+    --foreground: #e2e8f0;
+    --muted: #1e293b;
+    --muted-foreground: #94a3b8;
+    --accent: #60a5fa;
+    --accent-foreground: #0b1220;
+    --brand: #2dd4bf;
+    --brand-foreground: #042f2e;
+    --warm: #f59e0b;
+    --warm-foreground: #1c1003;
+    --chip-rose: #fb7185;
+    --chip-sky: #38bdf8;
+    --chip-lime: #a3e635;
+    --border: #334155;
+    --header-bg: #111827;
+    --header-fg: #e2e8f0;
+  }
 }
 
 body {
@@ -135,6 +138,12 @@ body {
 
 .text-link:hover {
   opacity: 0.8;
+}
+
+/* Links inside running text: underline so color is not the only cue */
+.text-link--inline {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 
 /* CTA buttons */
@@ -369,7 +378,8 @@ body {
   background-color: color-mix(in srgb, var(--brand) 10%, var(--background));
 }
 
-@media (prefers-reduced-motion: reduce) {
+/* Print too: sections not yet scrolled into view would otherwise print blank */
+@media print, (prefers-reduced-motion: reduce) {
   .skip-link {
     transition: none;
   }
@@ -399,5 +409,22 @@ body {
   .text-link,
   .btn-cta {
     transition: none;
+  }
+}
+
+@media print {
+  /* On screen the hero fills the viewport; on paper that wastes a page */
+  .hero-atmosphere {
+    min-height: 0;
+  }
+
+  /* Keep headings with their content; don't split project cards or papers */
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  article {
+    break-inside: avoid;
   }
 }

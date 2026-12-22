@@ -32,7 +32,9 @@ export function PresentationRow({
         {presentation.url ? (
           <>
             <span className="text-muted-foreground"> · </span>
-            <TextLink href={presentation.url}>Link</TextLink>
+            <TextLink href={presentation.url} className="text-link--inline">
+              Link
+            </TextLink>
           </>
         ) : null}
       </p>

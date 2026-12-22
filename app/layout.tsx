@@ -50,13 +50,16 @@ export default function RootLayout({
   const jsonLd = buildJsonLd();
 
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html
+      lang="en"
+      /* On <html>, not <body>: Tailwind resolves `--font-sans` at :root. */
+      className={`${sourceSans.variable} ${sourceSerif.variable}`}
+      suppressHydrationWarning
+    >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
-      <body
-        className={`${sourceSans.variable} ${sourceSerif.variable} font-sans antialiased`}
-      >
+      <body className="font-sans antialiased">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

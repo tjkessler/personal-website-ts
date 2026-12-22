@@ -15,7 +15,7 @@ export function HeroSection() {
     >
       <div className="hero-atmosphere__wash" aria-hidden="true" />
       <div className="hero-atmosphere__grid" aria-hidden="true" />
-      <Container className="relative z-10 min-w-0">
+      <Container className="relative z-10 w-full min-w-0">
         <h1 className="hero-enter hero-enter--1 mb-4 max-w-4xl font-serif text-[2rem] font-bold leading-tight tracking-tight text-foreground sm:text-5xl md:text-6xl">
           {person.name}
         </h1>

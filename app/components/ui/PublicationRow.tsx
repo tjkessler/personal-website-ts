@@ -33,12 +33,19 @@ export function PublicationRow({
         {publication.doi ? (
           <>
             <span className="text-muted-foreground"> · </span>
-            <TextLink href={doiHref(publication.doi)}>DOI</TextLink>
+            <TextLink
+              href={doiHref(publication.doi)}
+              className="text-link--inline"
+            >
+              DOI
+            </TextLink>
           </>
         ) : publication.url ? (
           <>
             <span className="text-muted-foreground"> · </span>
-            <TextLink href={publication.url}>Link</TextLink>
+            <TextLink href={publication.url} className="text-link--inline">
+              Link
+            </TextLink>
           </>
         ) : null}
       </p>

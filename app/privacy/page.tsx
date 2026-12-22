@@ -20,7 +20,10 @@ export default function Privacy() {
         </p>
         <p>
           Questions about this site:{" "}
-          <TextLink href={`mailto:${site.email}`}>{site.email}</TextLink>.
+          <TextLink href={`mailto:${site.email}`} className="text-link--inline">
+            {site.email}
+          </TextLink>
+          .
         </p>
       </div>
     </Section>

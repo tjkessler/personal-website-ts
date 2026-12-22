@@ -313,7 +313,7 @@ export default function ClientLayout({
     };
 
     const onResize = () => {
-      if (window.matchMedia("(min-width: 768px)").matches) {
+      if (window.matchMedia("(min-width: 1024px)").matches) {
         setMenuOpen(false);
       }
     };
@@ -344,11 +344,11 @@ export default function ClientLayout({
       {/* Fixed h-18 (4.5rem): hero min-height math depends on it (HeroSection). */}
       <header className="sticky top-0 z-[100] border-b border-border bg-header-bg text-header-fg">
         <Container className="flex h-18 min-w-0 items-center justify-between gap-3">
-          <div className="flex min-w-0 items-center gap-1 md:gap-8">
+          <div className="flex min-w-0 items-center gap-1 lg:gap-8">
             <button
               ref={menuButtonRef}
               type="button"
-              className={`${iconControlClass} md:hidden`}
+              className={`${iconControlClass} lg:hidden`}
               aria-label={menuOpen ? "Close menu" : "Open menu"}
               aria-expanded={menuOpen}
               aria-controls="mobile-menu"
@@ -388,14 +388,17 @@ export default function ClientLayout({
               {site.person.name}
             </Link>
             <nav
-              className="hidden h-10 items-center gap-1 md:flex"
+              className="hidden h-10 items-center gap-1 lg:flex"
               aria-label="Primary"
             >
               <NavLinks />
             </nav>
           </div>
-          <div className="flex shrink-0 items-center gap-1">
-            <IconNavLinks />
+          <div className="flex shrink-0 items-center sm:gap-1">
+            {/* Below 360px the name needs the room; Contact and the footer list these too. */}
+            <div className="flex items-center max-[359px]:hidden sm:gap-1">
+              <IconNavLinks />
+            </div>
             {mounted && (
               <button
                 ref={themeButtonRef}
