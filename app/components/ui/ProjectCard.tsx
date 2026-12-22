@@ -1,4 +1,4 @@
-import { pillars } from "@/content";
+import { caseStudyPath, pillars } from "@/content";
 import type { Project } from "@/content";
 import { doiHref } from "@/app/lib/links";
 import { TextLink } from "./TextLink";
@@ -17,7 +17,7 @@ function pillarLabel(id: Project["pillars"][number]): string {
   return pillars.find((p) => p.id === id)?.label ?? id;
 }
 
-/** Bordered project list item: title, summary, tech, pillars, optional links. */
+/** Bordered project list item: title, summary, role, tech, pillars, optional links. */
 export function ProjectCard({ project, className = "" }: ProjectCardProps) {
   const href = primaryHref(project);
   const classes = [
@@ -28,6 +28,10 @@ export function ProjectCard({ project, className = "" }: ProjectCardProps) {
     .join(" ");
 
   const secondaryLinks: { label: string; href: string }[] = [];
+  const caseStudy = caseStudyPath(project.id);
+  if (caseStudy) {
+    secondaryLinks.push({ label: "Case study", href: caseStudy });
+  }
   if (project.github && project.github !== href) {
     secondaryLinks.push({ label: "GitHub", href: project.github });
   }
@@ -53,6 +57,11 @@ export function ProjectCard({ project, className = "" }: ProjectCardProps) {
       <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">
         {project.summary}
       </p>
+      {project.role ? (
+        <p className="mt-2 text-sm leading-relaxed text-foreground sm:text-base">
+          <span className="font-semibold">My role:</span> {project.role}
+        </p>
+      ) : null}
       <ul className="mt-4 flex list-none flex-wrap gap-2 p-0">
         {project.pillars.map((pillar) => (
           <li key={pillar} className={pillarTagClassName(pillar)}>

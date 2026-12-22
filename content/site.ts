@@ -30,9 +30,9 @@ export const site: SiteContent = {
   consultingLine: "Available for select work",
   navItems: [
     { label: "About", href: "/#about" },
+    { label: "Projects", href: "/projects" },
     { label: "Experience", href: "/#experience" },
     { label: "Skills", href: "/#skills" },
-    { label: "Projects", href: "/projects" },
     { label: "Research", href: "/research" },
     { label: "Contact", href: "/#contact" },
     {

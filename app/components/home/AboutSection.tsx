@@ -26,9 +26,7 @@ function AwardList({ items }: { items: Award[] }) {
           </p>
           <p className="text-sm text-muted-foreground">
             {award.year}
-            {award.org ? (
-              <span className="text-muted-foreground/70"> · {award.org}</span>
-            ) : null}
+            {award.org ? ` · ${award.org}` : null}
           </p>
         </li>
       ))}
@@ -78,11 +76,7 @@ export function AboutSection() {
                   {entry.degree}
                 </p>
                 <p className="text-sm break-words text-muted-foreground">
-                  {entry.institution}
-                  <span className="text-muted-foreground/70">
-                    {" "}
-                    · {entry.dates}
-                  </span>
+                  {entry.institution} · {entry.dates}
                 </p>
               </li>
             ))}

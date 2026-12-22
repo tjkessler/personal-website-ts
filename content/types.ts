@@ -52,7 +52,10 @@ export interface SkillGroup {
 export interface Project {
   id: string;
   title: string;
+  /** What the project is and who it is for. */
   summary: string;
+  /** What Travis personally did; shown as “My role” on the card. */
+  role?: string;
   tech: string[];
   pillars: Pillar[];
   /** Featured on home Selected Work when true. */
@@ -63,6 +66,28 @@ export interface Project {
   github?: string;
   demo?: string;
   doi?: string;
+}
+
+/** One headed block of a case study; rendered paragraphs, then code, then bullets. */
+export interface CaseStudySection {
+  heading: string;
+  paragraphs: string[];
+  code?: string;
+  bullets?: string[];
+}
+
+/** Long-form page at `/projects/{slug}`, linked from the matching project card. */
+export interface CaseStudy {
+  /** Must match the `id` of an entry in `projects.ts`. */
+  slug: string;
+  title: string;
+  /** Opening line; also the meta description. */
+  summary: string;
+  /** Date the content was last updated (YYYY-MM-DD). */
+  lastModified: string;
+  facts: { label: string; value: string }[];
+  sections: CaseStudySection[];
+  links: { label: string; href: string }[];
 }
 
 export interface Publication {

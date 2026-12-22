@@ -1,0 +1,185 @@
+\documentclass{letter}
+\usepackage{graphicx}
+\usepackage{adjustbox}
+\usepackage[margin=1.0in]{geometry}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{enumitem}
+
+\newcommand{\tabitem}{~~\llap{\textbullet}~~}
+\pagenumbering{gobble}
+\newcolumntype{L}{@{}l@{\extracolsep{\fill}}}
+\newcolumntype{P}[1]{>{\centering\arraybackslash}p{#1}}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=cyan
+}
+\urlstyle{same}
+
+\begin{document}
+
+    \setlength\tabcolsep{0.0pt}
+    \begin{tabular*}{\linewidth}{L r}
+        \Large \textbf{Dr. Travis J. Kessler} & \large \url{travis.j.kessler@gmail.com} \\
+        \large AI and Machine Learning Engineer & \large \url{https://www.traviskessler.com} \\
+        \large NY, USA & \large \url{https://github.com/tjkessler}
+    \end{tabular*}
+
+    \medskip \medskip \hrule \medskip
+
+    \normalsize
+
+\noindent
+
+\textbf{Summary:} AI and machine learning engineer (PhD, Computer Engineering) with a proven record of impactful research, open-source software, and scalable AI systems for science, industry, and energy. Recognized for advancing computational methods and delivering practical solutions across multiple domains.
+
+\medskip
+\textbf{Leadership \& Awards:} Led and mentored technical teams and research projects, driving innovation and collaboration. Honored with the Dean’s Gold Medal, Outstanding PhD Award, and multiple first-place finishes in engineering and innovation competitions.
+
+\medskip
+\textbf{Technical Expertise:} Specialized in machine learning, deep learning, MLOps, and cloud architectures. Experienced in predictive modeling, simulation, and analytics. Published in top journals and conferences; creator of open-source tools for the research community.
+
+\medskip
+\textbf{Deployment Experience:} Architected and deployed secure, production-grade AI platforms and web applications, integrating authentication, payments, and automated CI/CD pipelines. Delivered robust, scalable solutions for research, analytics, and commercial use.
+
+    \medskip
+
+    \large \textbf{\underline{TECHNICAL SKILLS}} \medskip \small
+
+    \setlength\tabcolsep{0.4cm}
+    \begin{tabular*}{\linewidth}{p{5cm} p{5.1cm} p{4.7cm}}
+        \textbf{Programming \& Tools} & \textbf{ML \& Data Science} & \textbf{Cloud \& DevOps} \\
+        \tabitem Python, TypeScript, C/C++ & \tabitem Predictive/statistical modeling & \tabitem AWS, GCP, Azure \\
+        \tabitem React, FastAPI & \tabitem Regression, transformers & \tabitem Docker, Git, SVN \\
+        \tabitem TensorFlow, PyTorch & \tabitem LLM tuning, RAG, vector DBs & \tabitem SQL (Postgres), NoSQL \\
+        \tabitem Scikit-learn, NumPy, Pandas & \tabitem Web scraping, data pipelines & \tabitem Cloud deployment, CI/CD \\
+        \tabitem MATLAB, Jupyter, Ray, Dask & \tabitem Data visualization & \tabitem Containerization, MLOps
+    \end{tabular*}
+
+    \medskip \large \textbf{\underline{EDUCATION}} \medskip \normalsize
+
+    \setlength\tabcolsep{1.25cm}
+    \begin{tabular*}{\linewidth}{P{5.85cm} P{5.5cm}}
+        \textbf{PhD, Computer Engineering} & \textbf{B.S., Computer Engineering} \\
+        \textit{University of Massachusetts Lowell} & \textit{University of Massachusetts Lowell} \\
+        May 2023 & May 2018
+    \end{tabular*}
+
+    \medskip \large \textbf{\underline{EXPERIENCE}} \medskip \normalsize
+
+    \setlength\tabcolsep{0cm}
+
+    \begin{tabular*}{\linewidth}{L r}
+        \textbf{Founding Technical Consultant} & \textit{Apr. 2025 --- Present} \\
+        \textit{Cognitive Chemistry Labs} & 
+    \end{tabular*}
+
+    \small
+    \begin{itemize}[leftmargin=0.75cm]
+        \setlength{\itemsep}{0pt}
+            \item Engineered and deployed a highly scalable, serverless AI platform for computational chemistry and biology, accelerating high-throughput analysis and research workflows.
+            \item Built and launched a full-stack web application (TypeScript frontend, FastAPI backend), integrating Supabase for authentication and database management, and Modal for dynamic, serverless compute resources.
+            \item Delivered a user-centric website for account management, subscription billing, and compute job payments, integrating Stripe for secure, automated transactions.
+            \item Instituted comprehensive unit testing and CI/CD pipelines, driving code quality and enabling seamless automated deployment to development and production environments.
+    \end{itemize}
+    \normalsize
+
+    \newpage
+    \enlargethispage{2\baselineskip} % keeps the awards table on this page
+    
+    \begin{tabular*}{\linewidth}{L r}
+        \textbf{Research Engineer} & \textit{Oct. 2023 --- Apr. 2025} \\
+        \textit{AIMdyn, Inc.} & 
+    \end{tabular*}
+
+    \small
+    \begin{itemize}[leftmargin=0.75cm]
+        \setlength{\itemsep}{0pt}
+                \item Spearheaded development of data-driven solutions leveraging generative AI and deep learning to optimize forecasting, simulation, and analytic engine performance for strategic planning and discovery.
+                \item Integrated scalable, reusable MLOps components (MLflow, CI/CD, containerization), expediting experimentation and deployment of machine learning models for simulation and COA validation.
+                \item Orchestrated server cluster workflows and job scheduling systems, enabling high-throughput simulation and analytic engine operations for large-scale scenario exploration.
+                \item Advanced the SCEPTER program by creating unscripted, goal-oriented agents that autonomously discover novel, relevant, and interpretable courses of action (COAs) in trusted military simulation environments.
+                \item Devised and implemented algorithms to manage exponential growth of the global state-action space, enabling rapid exploration of large-scale military scenarios and achieving scenario exploration speeds up to 100,000x real-time.
+    \end{itemize}
+    \normalsize
+
+    \begin{tabular*}{\linewidth}{L r}
+        \textbf{Graduate Research Assistant} & \textit{Jan. 2019 --- Sep. 2023} \\
+        \textit{University of Massachusetts Lowell Energy \& Combustion Research Laboratory} & 
+    \end{tabular*}
+
+    \small
+    \begin{itemize}[leftmargin=0.75cm]
+        \setlength{\itemsep}{0pt}
+                \item Applied advanced machine learning and data engineering techniques for robust data preprocessing, modeling, and validation in alternative energy research projects.
+                \item Leveraged optimization algorithms (including biologically-inspired methods) to fine-tune hyper-parameters in supervised and unsupervised learning workflows, boosting predictive model accuracy.
+                \item Created and released PaDELPy, an open-source Python wrapper for PaDEL-Descriptor with more than 50,000 PyPI downloads a month, making molecular descriptor calculation accessible from Python workflows.
+                \item Automated data preprocessing pipelines in Python, enhancing consistency, reproducibility, and accuracy for downstream statistical evaluation.
+                \item Mentored research teams and provided technical leadership on software development, ensuring quality through code reviews, collaborative troubleshooting, and version control best practices (Git).
+    \end{itemize}
+    \normalsize
+
+    \begin{tabular*}{\linewidth}{L r}
+        \textbf{Implementation/DevOps Engineer} & \textit{June 2018 --- Jan. 2019} \\
+        \textit{Valora Technologies} & 
+    \end{tabular*}
+
+    \small
+    \begin{itemize}[leftmargin=0.75cm]
+        \setlength{\itemsep}{0pt}
+                \item Engineered automated extraction workflows to convert complex legal, financial, and government documents into actionable data insights, improving client deliverables.
+                \item Designed and optimized robust ETL pipelines, streamlining client document processing from intake to final data delivery and reducing turnaround time.
+                \item Led onboarding and training for new Implementation/DevOps engineers, empowering teams to master advanced data mining, pipeline configuration, and DevOps best practices.
+    \end{itemize}
+    \normalsize
+
+    \begin{tabular*}{\linewidth}{L r}
+        \textbf{Undergraduate Research Assistant} & \textit{June 2015 --- May 2018} \\
+        \textit{University of Massachusetts Lowell Energy \& Combustion Research Laboratory} & 
+    \end{tabular*}
+
+    \small
+    \begin{itemize}[leftmargin=0.75cm]
+        \setlength{\itemsep}{0pt}
+                \item Developed advanced predictive models to accurately forecast chemical properties from molecular structures, driving innovation in QSAR/QSPR research.
+                \item Designed and deployed high-performance neural network architectures for complex, multidimensional datasets, increasing model accuracy and reliability.
+                \item Created and released open-source software packages for machine learning, feature extraction, and hyper-parameter optimization, enabling the research community with robust, reusable tools.
+                \item Published impactful research in leading scientific journals and conferences, including \textit{Fuel}, \textit{The Journal of Open Source Software}, and the \textit{ASME Internal Combustion Engine Fall Conference}.
+    \end{itemize}
+    \normalsize
+
+    \medskip \large \textbf{\underline{SELECTED AWARDS \& HONORS}} \medskip \small
+
+    \begin{tabular*}{\linewidth}{L r}
+        Dean’s Gold Medal for Outstanding Academic Achievement & \textit{May 2023} \\
+        Computer Engineering Department Award for Outstanding Ph.D. & \textit{May 2023} \\
+        Best Presentation, ASME ICEF 2019 Conference & \textit{Oct. 2019} \\
+        $ 1^{st} $ place, Symbotic Warehouse Robot Prototyping Competition & \textit{May 2018} \\
+        Innovative Technology Solution, UMass Lowell DifferenceMaker 50K Idea Challenge & \textit{April 2017} \\
+        $ 1^{st} $ place, Francis College of Engineering Prototyping Competition & \textit{Dec. 2016}
+    \end{tabular*}
+
+    \newpage
+
+    \medskip \large \textbf{\underline{PUBLISHED WORKS}} \medskip \footnotesize
+
+    \renewcommand{\arraystretch}{1.5}
+    \begin{tabular*}{\linewidth}{p{0.08\linewidth} p{0.92\linewidth}}
+        PB12. & Fnu Gorky, Apolo Nambo, \textbf{Travis J. Kessler}, J. Hunter Mack, Maria L. Carreon. “$ CO_2 $ and HDPE Upcycling: A Plasma Catalysis Alternative”. \textit{Industrial \& Engineering Chemistry Research} (2023). \url{https://doi.org/10.1021/acs.iecr.3c02403} \\
+        PB11. & Amina SubLaban, \textbf{Travis Kessler}, Noah Van Dam, J. Hunter Mack. “Artificial Neural Network Models for Octane Number and Octane Sensitivity: A Quantitative Structure Property Relationship Approach to Fuel Design”. \textit{Journal of Energy Resources Technology} (2023). \url{https://doi.org/10.1115/1.4062189} \\
+        PB10. & \textbf{Travis Kessler}, Amina SubLaban, J. Hunter Mack. “Predicting the Cetane Number, Sooting Tendency, and Energy Density of Terpene Fuel Additives”. \textit{ASME Internal Combustion Engine Division Fall Technical Conference} (2022). \url{https://doi.org/10.1115/ICEF2022-91163} \\
+        PB9. & \textbf{Travis Kessler}, Thomas Schwartz, Hsi-Wu Wong, J. Hunter Mack. “Evaluating Diesel/Biofuel Blends Using Artificial Neural Networks and Linear/Nonlinear Equations”. \textit{ASME Internal Combustion Engine Division Fall Technical Conference} (2021). \url{https://doi.org/10.1115/ICEF2021-67785} \\
+        PB8. & \textbf{Travis Kessler}, Thomas Schwartz, Hsi-Wu Wong, J. Hunter Mack. “Predicting the Cetane Number, Yield Sooting Index, Kinematic Viscosity, and Cloud Point for Catalytically Upgraded Pyrolysis Oil Using Artificial Neural Networks”. \textit{ASME Internal Combustion Engine Division Fall Technical Conference} (2020). \url{https://doi.org/10.1115/ICEF2020-2978} \\
+        PB7. & \textbf{Travis Kessler}, Peter C. St. John, Junqing Zhu, Charles S. McEnally, Lisa D. Pfefferle, J. Hunter Mack. “A comparison of computational models for predicting yield sooting index”. \textit{Proceedings of the Combustion Institute} (2020). \url{https://doi.org/10.1016/j.proci.2020.07.009} \\
+        PB6. & \textbf{Travis Kessler}, Thomas Schwartz, Hsi-Wu Wong, J. Hunter Mack. “Screening Compounds for Fast Pyrolysis and Catalytic Biofuel Upgrading Using Artificial Neural Networks”. \textit{ASME Internal Combustion Engine Division Fall Technical Conference} (2019). \url{https://doi.org/10.1115/ICEF2019-7170} \\
+        PB5. & Sanskriti Sharma, Hernan Gelaf-Romer, \textbf{Travis Kessler}, J. Hunter Mack. “ECabc: A feature tuning program focused on Artificial Neural Network hyperparameters”. \textit{Journal of Open Source Software} (2019). \url{https://doi.org/10.21105/joss.01420} \\
+        PB4. & \textbf{Travis Kessler}, Eric Sacia, Alexis Bell, J. Hunter Mack. “Artificial neural network based predictions of cetane number for furanic biofuel additives”. \textit{Fuel}, 206, 171-179 (2017). \url{https://doi.org/10.1016/j.fuel.2017.06.015} \\
+        PB3. & \textbf{Travis Kessler}, Gregory Dorian, J. Hunter Mack. “Application of a Rectified Linear Unit (ReLU) Based Artificial Neural Network to Cetane Number Predictions”. \textit{ASME Internal Combustion Engine Division Fall Technical Conference} (2017). \url{https://doi.org/10.1115/icef2017-3614} \\
+        PB2. & \textbf{Travis Kessler}, J. Hunter Mack. “ECNet: Large scale machine learning projects for fuel property prediction”. \textit{Journal of Open Source Software} (2017). \url{https://doi.org/10.21105/joss.00401} \\
+        PB1. & \textbf{Travis Kessler}, Eric Sacia, Alexis Bell, J. Hunter Mack. “Predicting the Cetane Number of Furanic Biofuel Candidates Using an Improved Artificial Neural Network Based on Molecular Structure”. \textit{ASME Internal Combustion Engine Division Fall Technical Conference} (2016). \url{https://doi.org/10.1115/icef2016-9383}
+    \end{tabular*}
+
+\end{document}

@@ -12,10 +12,15 @@ export default function Research() {
   return (
     <Section>
       <Heading as="h1">Research</Heading>
-      <PublicationList
-        publications={publications}
-        emptyMessage="Publications coming soon."
-      />
+
+      <div className="mt-8">
+        <Heading as="h2">Publications</Heading>
+        <PublicationList
+          publications={publications}
+          emptyMessage="Publications coming soon."
+          className="mt-2 list-none p-0"
+        />
+      </div>
 
       <div className="mt-12">
         <Heading as="h2">Presentations</Heading>

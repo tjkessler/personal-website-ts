@@ -2,6 +2,7 @@
 
 export type {
   Award,
+  CaseStudy,
   NavItem,
   Presentation,
   Project,
@@ -11,6 +12,7 @@ export type {
 } from "./types";
 
 export { education, featuredAwards, otherAwards } from "./awards";
+export { caseStudies, caseStudyPath } from "./caseStudies";
 export { experience } from "./experience";
 export { pillars } from "./pillars";
 export {

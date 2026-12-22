@@ -9,10 +9,8 @@ import {
 /** Skills: categorized bordered chips from content/skills.ts (blueprint 3.5). */
 export function SkillsSection() {
   return (
-    <Section id="skills" tone="warm">
-      <Heading as="h2" mark="warm">
-        Skills
-      </Heading>
+    <Section id="skills" tone="brand">
+      <Heading as="h2">Skills</Heading>
       <ul className="grid list-none gap-8 p-0 sm:grid-cols-2 sm:gap-x-8 sm:gap-y-10">
         {skillGroups.map((group) => {
           const variant = skillGroupTagVariant[group.id] ?? "default";

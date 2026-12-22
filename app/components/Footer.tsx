@@ -13,7 +13,7 @@ export function Footer() {
           <p className="m-0">
             © {year} {person.name}
           </p>
-          <p className="m-0 text-xs text-muted-foreground/80">
+          <p className="m-0 text-xs">
             Fonts: Source Sans 3 and Source Serif 4 (SIL OFL)
           </p>
           <p className="m-0">
