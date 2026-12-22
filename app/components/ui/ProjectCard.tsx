@@ -1,4 +1,4 @@
-import { pillars } from "@/content";
+import { caseStudyPath, pillars } from "@/content";
 import type { Project } from "@/content";
 import { doiHref } from "@/app/lib/links";
 import { TextLink } from "./TextLink";
@@ -28,6 +28,10 @@ export function ProjectCard({ project, className = "" }: ProjectCardProps) {
     .join(" ");
 
   const secondaryLinks: { label: string; href: string }[] = [];
+  const caseStudy = caseStudyPath(project.id);
+  if (caseStudy) {
+    secondaryLinks.push({ label: "Case study", href: caseStudy });
+  }
   if (project.github && project.github !== href) {
     secondaryLinks.push({ label: "GitHub", href: project.github });
   }

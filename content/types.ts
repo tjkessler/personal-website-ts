@@ -68,6 +68,28 @@ export interface Project {
   doi?: string;
 }
 
+/** One headed block of a case study; rendered paragraphs, then code, then bullets. */
+export interface CaseStudySection {
+  heading: string;
+  paragraphs: string[];
+  code?: string;
+  bullets?: string[];
+}
+
+/** Long-form page at `/projects/{slug}`, linked from the matching project card. */
+export interface CaseStudy {
+  /** Must match the `id` of an entry in `projects.ts`. */
+  slug: string;
+  title: string;
+  /** Opening line; also the meta description. */
+  summary: string;
+  /** Date the content was last updated (YYYY-MM-DD). */
+  lastModified: string;
+  facts: { label: string; value: string }[];
+  sections: CaseStudySection[];
+  links: { label: string; href: string }[];
+}
+
 export interface Publication {
   id: string;
   title: string;
