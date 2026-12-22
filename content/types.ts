@@ -52,7 +52,10 @@ export interface SkillGroup {
 export interface Project {
   id: string;
   title: string;
+  /** What the project is and who it is for. */
   summary: string;
+  /** What Travis personally did; shown as “My role” on the card. */
+  role?: string;
   tech: string[];
   pillars: Pillar[];
   /** Featured on home Selected Work when true. */

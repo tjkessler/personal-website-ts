@@ -17,7 +17,7 @@ function pillarLabel(id: Project["pillars"][number]): string {
   return pillars.find((p) => p.id === id)?.label ?? id;
 }
 
-/** Bordered project list item: title, summary, tech, pillars, optional links. */
+/** Bordered project list item: title, summary, role, tech, pillars, optional links. */
 export function ProjectCard({ project, className = "" }: ProjectCardProps) {
   const href = primaryHref(project);
   const classes = [
@@ -53,6 +53,11 @@ export function ProjectCard({ project, className = "" }: ProjectCardProps) {
       <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">
         {project.summary}
       </p>
+      {project.role ? (
+        <p className="mt-2 text-sm leading-relaxed text-foreground sm:text-base">
+          <span className="font-semibold">My role:</span> {project.role}
+        </p>
+      ) : null}
       <ul className="mt-4 flex list-none flex-wrap gap-2 p-0">
         {project.pillars.map((pillar) => (
           <li key={pillar} className={pillarTagClassName(pillar)}>

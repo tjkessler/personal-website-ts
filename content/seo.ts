@@ -5,10 +5,10 @@ import type { PageSeo, SiteSeo } from "./types";
 const siteName = site.person.name;
 
 const home: PageSeo = {
-  title: siteName,
+  title: `${siteName} · AI and Machine Learning Engineer`,
   description: site.person.shortBio,
   path: "/",
-  lastModified: "2026-07-18",
+  lastModified: "2026-12-21",
 };
 
 const projects: PageSeo = {
@@ -16,7 +16,7 @@ const projects: PageSeo = {
   description:
     "Full-stack, ML/AI, and scientific computing projects — from production SaaS and agentic analytics to open-source scientific tools.",
   path: "/projects",
-  lastModified: "2026-07-18",
+  lastModified: "2026-12-21",
 };
 
 const research: PageSeo = {

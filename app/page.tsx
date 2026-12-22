@@ -20,13 +20,13 @@ export default function Home() {
         <AboutSection />
       </Reveal>
       <Reveal>
+        <WorkSection />
+      </Reveal>
+      <Reveal>
         <ExperienceSection />
       </Reveal>
       <Reveal>
         <SkillsSection />
-      </Reveal>
-      <Reveal>
-        <WorkSection />
       </Reveal>
       <Reveal>
         <ResearchSection />
